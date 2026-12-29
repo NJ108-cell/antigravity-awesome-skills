@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/antigravity-awesome-skills) · [Issues](https://github.com/NJ108-cell/antigravity-awesome-skills/issues) · [Commits](https://github.com/NJ108-cell/antigravity-awesome-skills/commits/main) · [Releases](https://github.com/NJ108-cell/antigravity-awesome-skills/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>AGENT SKILL REGISTRY</strong><br>Installable skills, bundles, and workflows for a broad set of coding agents and CLI tools.</td><td align="center"><code>DISCOVER</code><br>↓<br><code>INSTALL</code><br>↓<br><code>INVOKE</code></td></tr></table>
+
+<details><summary>Choose a route into the library</summary>
+
+[Why this repo](#why-this-repo) · [Installation](#installation) · [Choose your tool](#choose-your-tool)
+
+</details>
+
 
 ## Overview
 
@@ -270,7 +277,7 @@ Support is optional. The project stays free and open-source for everyone.
 
 We stand on the shoulders of giants.
 
-👉 **[View the Full Attribution Ledger](docs/sources/sources.md)**
+ **[View the Full Attribution Ledger](docs/sources/sources.md)**
 
 Key contributors and sources include:
 
