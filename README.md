@@ -13,6 +13,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>AGENT SKILL REGISTRY / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/antigravity-awesome-skills/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/antigravity-awesome-skills?style=for-the-badge&amp;color=8B5CF6&amp;logo=github&amp;logoColor=white" alt="antigravity-awesome-skills Stars"></a> <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/antigravity-awesome-skills?style=for-the-badge&amp;color=8B5CF6&amp;logo=github&amp;logoColor=white" alt="antigravity-awesome-skills Forks"></a> <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/antigravity-awesome-skills?style=for-the-badge&amp;color=8B5CF6&amp;logo=github&amp;logoColor=white" alt="antigravity-awesome-skills Issues"></a> <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/antigravity-awesome-skills?style=for-the-badge&amp;color=8B5CF6&amp;logo=github&amp;logoColor=white" alt="antigravity-awesome-skills Contributors"></a> <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/antigravity-awesome-skills?style=for-the-badge&amp;color=8B5CF6&amp;logo=github&amp;logoColor=white" alt="antigravity-awesome-skills Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/antigravity-awesome-skills/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/antigravity-awesome-skills/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/antigravity-awesome-skills) · [Commit history](https://github.com/NJ108-cell/antigravity-awesome-skills/commits) · [Release history](https://github.com/NJ108-cell/antigravity-awesome-skills/releases)
+
+</details>
+
 ## Overview
 
 This repository is an installable catalog of reusable skills for AI coding assistants.  
@@ -598,14 +610,14 @@ We officially thank the following contributors for their help in making this rep
 ## Star History
 
 <a href="https://www.star-history.com/#sickn33/antigravity-awesome-skills&type=date&legend=top-left">
- <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=sickn33/antigravity-awesome-skills&type=date&legend=top-left" />
+ <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=sickn33/antigravity-awesome-skills&amp;type=date&amp;legend=top-left" />
 </a>
 
 <a href="https://www.star-history.com/sickn33/antigravity-awesome-skills">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sickn33/antigravity-awesome-skills&style=landscape1&theme=dark" />
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sickn33/antigravity-awesome-skills&style=landscape1" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sickn33/antigravity-awesome-skills&style=landscape1" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sickn33/antigravity-awesome-skills&amp;style=landscape1" />
  </picture>
 </a>
 
