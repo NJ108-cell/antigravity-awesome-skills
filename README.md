@@ -1,28 +1,43 @@
-<!-- registry-sync: version=10.5.0; skills=1431; stars=34143; updated_at=2026-04-20T18:07:47+00:00 -->
-# 🌌 Antigravity Awesome Skills: 1,431+ Agentic Skills for Claude Code, Gemini CLI, Cursor, Copilot & More
+# Antigravity Awesome Skills
 
-> **Installable GitHub library of 1,431+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and other AI coding assistants.**
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/antigravity-awesome-skills?style=flat-square)](https://github.com/NJ108-cell/antigravity-awesome-skills/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/antigravity-awesome-skills?style=flat-square&branch=main)](https://github.com/NJ108-cell/antigravity-awesome-skills/commits/main) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/antigravity-awesome-skills?style=flat-square)](https://github.com/NJ108-cell/antigravity-awesome-skills)
 
-Antigravity Awesome Skills is an installable GitHub library and npm installer for reusable `SKILL.md` playbooks. It is designed for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, Kiro, OpenCode, GitHub Copilot, and other AI coding assistants that benefit from structured operating instructions. Instead of collecting one-off prompt snippets, this repository gives you a searchable, installable catalog of skills, bundles, workflows, plugin-safe distributions, and practical docs that help agents perform recurring tasks with better context, stronger constraints, and clearer outputs.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/antigravity-awesome-skills) · [Issues](https://github.com/NJ108-cell/antigravity-awesome-skills/issues) · [Commits](https://github.com/NJ108-cell/antigravity-awesome-skills/commits/main) · [Releases](https://github.com/NJ108-cell/antigravity-awesome-skills/releases)
 
-You can use this repo to install a broad multi-tool skill library, start from role-based bundles, or jump into workflow-driven execution for planning, coding, debugging, testing, security review, infrastructure, product work, and growth tasks. The root README is intentionally a high-signal landing page: understand what the project is, install it quickly, choose the right tool path, and then follow deeper docs only when you need them.
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-**Start here:** [Star the repo](https://github.com/sickn33/antigravity-awesome-skills/stargazers) · [Install in 1 minute](#installation) · [Choose your tool](#choose-your-tool) · [Best skills by tool](#best-skills-by-tool) · [📚 Browse 1,431+ Skills](#browse-1431-skills) · [Bundles](docs/users/bundles.md) · [Workflows](docs/users/workflows.md) · [Plugins for Claude Code and Codex](docs/users/plugins.md)
+## Overview
 
-[![GitHub stars](https://img.shields.io/badge/⭐%2034%2C000%2B%20Stars-gold?style=for-the-badge)](https://github.com/sickn33/antigravity-awesome-skills/stargazers)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Anthropic-purple)](https://claude.ai)
-[![Cursor](https://img.shields.io/badge/Cursor-AI%20IDE-orange)](https://cursor.sh)
-[![Codex CLI](https://img.shields.io/badge/Codex%20CLI-OpenAI-green)](https://github.com/openai/codex)
-[![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-Google-blue)](https://github.com/google-gemini/gemini-cli)
-[![Latest Release](https://img.shields.io/github/v/release/sickn33/antigravity-awesome-skills?display_name=tag&style=for-the-badge)](https://github.com/sickn33/antigravity-awesome-skills/releases/latest)
-[![Install with NPX](https://img.shields.io/badge/Install-npx%20antigravity--awesome--skills-black?style=for-the-badge&logo=npm)](#installation)
-[![Kiro](https://img.shields.io/badge/Kiro-AWS-orange?style=for-the-badge)](https://kiro.dev)
-[![Copilot](https://img.shields.io/badge/Copilot-GitHub-lightblue?style=for-the-badge)](https://github.com/features/copilot)
-[![OpenCode](https://img.shields.io/badge/OpenCode-CLI-gray?style=for-the-badge)](https://github.com/opencode-ai/opencode)
-[![Antigravity](https://img.shields.io/badge/Antigravity-AI%20IDE-red?style=for-the-badge)](https://github.com/sickn33/antigravity-awesome-skills)
+This repository is an installable catalog of reusable skills for AI coding assistants.  
+It includes skill files, bundles, workflows, and installation options for multiple tools.  
+The README documents installation, tool selection, verification, and usage.  
 
-**Current release: V10.5.0.** Trusted by 34k+ GitHub stargazers, this repository combines official and community skill collections with bundles, workflows, installation paths, and docs that help you go from first install to daily use quickly.
+## Features
+
+- Browse and install reusable agent skill playbooks.
+- Select tool-specific bundles and installation targets.
+- Verify the installation and run skills using the documented commands.
+
+## Technology stack
+
+- **Languages / implementation:** Batchfile, C++, CSS, Go, Go Template, HTML, Java, JavaScript, Python, Shell, Swift, TypeScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Choose an installation path and follow the verified commands in the detailed documentation below.
+
+## Usage
+
+Use the documented installer and select a skill or bundle for your coding assistant.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## Why This Repo
 
